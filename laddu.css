@@ -1,0 +1,501 @@
+
+.mithai-hero {
+    position: relative;
+    width: 100%;
+    height: 520px;
+    background-color: #fff;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end; 
+}
+
+.hero{
+   position: relative;
+}
+
+.hero-content{
+   position: relative;
+   z-index: 2;
+}
+
+.mandala-bg{
+    position: absolute;
+    inset: 0;
+
+    background-image: url("background banner.png");
+
+    background-size: cover;
+    background-position: center;
+
+    opacity: 0.7;
+
+    z-index: 1;
+}
+
+
+.product-img-wrapper{
+    display: inline-block;
+  margin: 6px;
+  border-bottom: 2px solid #ec8524; /* orange line */
+  padding-bottom: 15px; /* spacing between image and border */
+}
+
+.hero-text-box {
+    max-width: 650px;
+    padding: 0 20px;
+    text-align: center;
+}
+
+
+
+.hero-main-title{
+
+    font-family: 'Georgia', serif;
+    font-size: 42px;
+    color: #291704;
+
+    margin: 5px 0 15px 0;
+
+    font-weight: 700;
+    letter-spacing: 0.5px;
+
+    text-align: center;
+}
+
+.hero-desc {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #555;
+    font-weight: 400;
+}
+
+
+.products-title-container {
+    max-width: 1250px;
+    margin: 40px auto 10px auto;
+    padding: 0 20px;
+}
+
+.main-products-heading {
+    font-family:'Times New Roman', Times, serif;
+    font-size: 36px;
+    color: #1a1a1a;
+    font-weight: 600;
+}
+
+
+.decorative-line {
+    position: relative;
+    width: 100%;
+    height: 1px;
+    background-color: #d1b48c; 
+    margin-top: 15px;
+}
+/* ஒட்டுமொத்த ப்ராடக்ட் பகுதி */
+.products-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* மெயின் கிரிட் பெட்டி - ஒரு லைனுக்கு 3 பெரிய கார்டுகள் */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 45px 30px; /* வரிசைகளுக்கும் கார்டுகளுக்கும் இடையே கச்சிதமான கேப் */
+    width: 100%;
+}
+
+/* தனித்தனி ப்ராடக்ட் கார்டு */
+.product-card {
+    display: flex;
+    flex-direction: column;
+    background-color: transparent;
+    width: 100%;
+}
+
+/* 💡 இமேஜை நல்ல பெரிய அளவில் காட்டும் பகுதி */
+.product-img-wrapper {
+    width: 100%;
+    height: 380px; /* இமேஜ் நல்ல பெரிய செவ்வக வடிவில் தெரிய உயரம் கூட்டப்பட்டுள்ளது */
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.product-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* இமேஜ் நசுங்காமல் கச்சிதமாக ஃபிட் ஆகும் */
+}
+
+/* ப்ராடக்ட் விவரங்கள் */
+.product-info {
+    padding-top: 12px;
+}
+
+.product-name {
+    font-size: 15px;
+    color: #222;
+    margin: 0 0 5px 0;
+    font-weight: 500;
+    font-family: sans-serif;
+}
+
+/* ஸ்டார் ரேட்டிங் */
+.rating-stars {
+    color: #d87020; /* ஸ்கிரீன்ஷாட்டில் உள்ள அதே பிராண்ட் ஆரஞ்சு/மெரூன் கலர் ஸ்டார் */
+    font-size: 11px;
+    margin-bottom: 10px;
+}
+
+.rating-stars small {
+    color: #777;
+    margin-left: 5px;
+}
+
+/* விலை மற்றும் எடை கோடு */
+.price-weight {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #f2e6dc;
+    padding-top: 10px;
+    margin-top: 4px;
+}
+
+.price {
+    color: #d87020;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.weight {
+    color: #999;
+    font-size: 13px;
+}
+
+/* ==========================================================================
+   PAGINATION STYLING (கீழே இருக்கும் பக்க எண்கள் டிசைன்)
+   ========================================================================== */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    gap: 8px;
+}
+
+.page-number, .page-next {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%; /* வட்ட வடிவம் */
+    color: #555;
+    text-decoration: none;
+    font-size: 14px;
+    font-family: sans-serif;
+    transition: all 0.2s ease;
+}
+
+/* மவுஸ் வைக்கும் போது அல்லது ஆக்டிவாக இருக்கும் போது மாறும் நிறம் */
+.page-number.active, .page-number:hover, .page-next:hover {
+    background-color: #f5f5f5;
+    color: #000;
+    font-weight: bold;
+}
+
+.page-dots {
+    color: #999;
+    padding: 0 4px;
+}
+
+
+
+/* ==========================================================================
+   RESPONSIVE DESIGN (மொபைல் போன்களில் தானாக மாறும் அமைப்பு)
+   ========================================================================== */
+@media (max-width: 992px) {
+    .products-grid { grid-template-columns: repeat(2, 1fr); }
+    .product-img-wrapper { height: 320px; }
+}
+
+@media (max-width: 600px) {
+    .products-grid { grid-template-columns: 1fr; }
+    .product-img-wrapper { height: 280px; }
+}
+.gold-mandala-icon {
+    position: absolute;
+    right: 15%; 
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #f8f5f2; 
+    padding: 0 10px;
+    color: #c0762c;
+    font-size: 18px;
+}
+
+
+.shop-layout-container {
+    max-width: 1250px;
+    margin: 30px auto 60px auto;
+    display: flex; 
+    gap: 40px;
+    padding: 0 20px;
+}
+
+/* 3.1 SIDEBAR FILTER */
+.sidebar-filter {
+    width: 220px; 
+    flex-shrink: 0;
+}
+
+.filter-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.filter-header h3 {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #333;
+    font-weight: 600;
+}
+
+.filter-links {
+    list-style: none;
+}
+
+.filter-links li {
+    margin-bottom: 12px;
+}
+
+.filter-links a {
+    text-decoration: none;
+    color: #666;
+    font-size: 14px;
+    transition: color 0.2s;
+}
+
+.filter-links a:hover, 
+.filter-links a.active {
+    color: #1a1a1a;
+    font-weight: 500; /* செலக்ட் ஆன லிங்க் தடிமனாக மாற */
+}
+
+/* 3.2 PRODUCTS REGION (Sorting + Cards Grid) */
+.products-display-area {
+    flex-grow: 1; /* மீதமிருக்கும் மொத்த இடத்தையும் எடுத்துக்கொள்ளும் */
+}
+
+/* Dropdown Sort Bar (Top Right) */
+.sorting-bar {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 25px;
+}
+
+.sorting-bar select {
+    border: none;
+    background: transparent;
+    font-size: 14px;
+    color: #333;
+    cursor: pointer;
+    outline: none;
+    font-weight: 500;
+}
+
+/* PRODUCTS GRID */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* ஒரே வரிசையில் சரியாக 3 கார்டுகள் */
+    gap: 30px;
+}
+
+/* INDIVIDUAL PRODUCT CARD */
+/* மெயின் கிரிட் பெட்டி - ஒரு வரிசைக்கு 3 கார்டுகள் */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 40px 30px; 
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* தனித்தனி ப்ராடக்ட் கார்டு */
+.product-card {
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* 💡 கார்டுக்குள் இருக்கும் அனைத்தையும் சென்டர் செய்ய */
+    text-align: center;  /* 💡 எழுத்துக்களையும் மையப்படுத்த */
+    cursor: pointer;
+    width: 100%;
+}
+
+/* 💡 இமேஜ் பாக்ஸ் - இப்போ சென்டர்ல நேர்த்தியா பெருசாகும் */
+.product-img-wrapper {
+    width: 100%;       /* 200%-லிருந்து 100% ஆக மாற்றப்பட்டுள்ளது */
+    max-width: 360px;  /* இமேஜ் அதிகபட்சம் எவ்வளவு பெருசு வரலாம் என்ற கட்டுப்பாடு */
+    height: 320px;     /* கச்சிதமான செவ்வக உயரம் */
+    border-radius: 4px;
+    overflow: hidden;
+    background-color: #fff;
+    display: flex;
+    justify-content: center; /* 💡 இமேஜை கிடைமட்டமாக சென்டர் செய்ய */
+    align-items: center;     /* 💡 இமேஜை செங்குத்தாக சென்டர் செய்ய */
+}
+
+.product-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* 💡 இமேஜ் நசுங்காமல் மையப்பகுதியை மட்டும் கச்சிதமாகக் காட்டும் */
+    transition: transform 0.4s ease;
+}
+
+/* மவுஸ் வைக்கும் போது லேசான ஜூம் எஃபெக்ட் */
+.product-card:hover .product-img-wrapper img {
+    transform: scale(1.04);
+}
+
+/* ப்ராடக்ட் விவரங்கள் அடங்கிய பகுதி */
+.product-info {
+    width: 100%;
+    max-width: 360px; /* இமேஜின் அதே அகலத்திற்கு விவரங்களும் நேராக வர */
+    padding-top: 12px;
+}
+
+.product-name {
+    font-size: 15px;
+    color: #333;
+    margin: 0 0 5px 0;
+    font-weight: 500;
+}
+
+.rating-stars {
+    color: #e6a100;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+/* விலை மற்றும் எடை கோடு */
+.price-weight {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #f2e6dc;
+    padding-top: 10px;
+    margin-top: 4px;
+}
+
+.price {
+    color: #d87020;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.weight {
+    color: #999;
+    font-size: 13px;
+}
+
+
+
+/* ===============================
+===========================================
+   RESPONSIVE (மொபைல் போன்களில் உடையாமல் இருக்க)
+   ========================================================================== */
+@media (max-width: 992px) {
+    .shop-layout-container {
+        flex-direction: column; /* டேப்லெட்களில் சைட்பார் மேலே வந்துவிடும் */
+    }
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 கார்டுகளாக மாறும் */
+    }
+    .arch-container {
+        height: 380px;
+        border-top-left-radius: 50% 80px;
+        border-top-right-radius: 50% 80px;
+    }
+    .hero-main-title { font-size: 34px; }
+}
+
+@media (max-width: 600px) {
+    .products-grid {
+        grid-template-columns: 1fr; /* மொபைலில் ஒரு கார்டு மட்டும் தெரியும் */
+    }
+}
+
+.footer {
+  background: #fff8f0;
+  color: #333;
+  padding: 50px 20px;
+  border-top: 4px solid #f57c00;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-container div {
+  flex: 1 1 220px;
+  margin: 20px;
+}
+
+.footer h2, .footer h3 {
+  color: #f57c00;
+  margin-bottom: 15px;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+}
+.footer-container img{
+    width: 120px;
+}
+.footer ul li {
+  margin-bottom: 8px;
+}
+
+.footer ul li a {
+  color: #333;
+  text-decoration: none;
+}
+
+.footer ul li a:hover {
+  color: #f57c00;
+}
+
+.footer-social img {
+  width: 1300px;
+  margin-right: 40px;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+  color: #555;
+}
+
+.product-img-wrapper{
+    display: inline-block;
+  margin: 6px;
+  border-bottom: 3px solid #ec8524; /* orange line */
+  padding-bottom: 15px; /* spacing between image and border */
+}
